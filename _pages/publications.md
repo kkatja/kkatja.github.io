@@ -5,30 +5,75 @@ permalink: /publications/
 author_profile: true
 ---
 
-This was last updated in September 2024. See the most up-to-date list on the [arXiv](https://arxiv.org/a/klobas_k_1.html) and on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.
+This was last updated in November 2026. See the most up-to-date list on the [arXiv](https://arxiv.org/a/klobas_k_1.html) and on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.
 
 Preprints
 ---------
-* K. Klobas, *Non-equilibrium dynamics of symmetry-resolved
-entanglement and entanglement asymmetry: Exact asymptotics in Rule 54*,
-[arXiv:2407.21793](https://arxiv.org/abs/2407.21793) (2024).
+* A. Russotto, K. Klobas, P. Calabrese, and B. Bertini, *Gaussian Scrooge ensemble from deep
+thermalization in free-fermions*,
+[arXiv:2610.10279](https://arxiv.org/abs/2610.10279) (2026).
 
-* B. Bertini, K. Klobas, P. Kos, D. Malz, *Quantum and classical
-dynamics with random permutation circuits*,
-[arXiv:2407.11960](https://arxiv.org/abs/2407.11960) (2024).
+* R. Travaglino, K. Klobas, B. Bertini, P. Calabrese, *Dynamical correlation functions of extensive charges after global quantum quenches*,
+[arXiv:2607.19208](https://arxiv.org/abs/2607.19208) (2026).
 
-* C. De Fazio, J. P. Garrahan, K. Klobas, *Exact results on the
-dynamics of the stochastic Floquet-East model*,
-[arXiv:2406.17464](https://arxiv.org/abs/2406.17464) (2024).
+* K. Klobas, *Exact subsystem dynamics in the deterministic Floquet-PXP model*,
+[arXiv:2606.27337](https://arxiv.org/abs/2606.27337) (2026).
 
-* K. Klobas, C. Rylands, B. Bertini, *Translation symmetry restoration
-under random unitary dynamics*,
-[arXiv:2406.04296](https://arxiv.org/abs/2406.04296) (2024).
+* R. Travaglino, P. Calabrese, K. Klobas, and B. Bertini, *Space-time duality approach to (inhomogeneous) integrable quenches*,
+[arXiv:2606.20445](https://arxiv.org/abs/2606.20445) (2026).
 
+* C. Li, B. Bertini, K. Klobas, T. Zhou, *Low rank structure of the reduced transition matrix*,
+[arXiv:2605.12665](https://arxiv.org/abs/2605.12665) (2026).
 
 
 Refereed journal papers
 -----------------------
+* J. Bannister, K. Klobas, C. Rylands, B. Bertini, *Initial state memory in finite random brickwork circuits*, 
+Phys. Rev. B *in press* (2026),
+[arXiv:2603.23469](https://arxiv.org/abs/2603.23469).
+
+* R. Senese, B. Bertini, K. Klobas, P. Calabrese, *Athermality of generalized Gibbs ensembles*,
+[JQUANT **1**, 001006] (https://doi.org/10.22323/421920260816212446) (2026),
+[arXiv:2606.30762](https://arxiv.org/abs/2606.30762).
+
+* J. Riddell, K. Klobas, B. Bertini, *Quantum state designs from minimally random quantum
+circuits*, 
+[PRX Quantum **7**, 033047](https://doi.org/10.1103/kfzr-2k5r) (2026),
+[arXiv:2503.05698](https://arxiv.org/abs/2503.05698).
+
+* D. Szász-Schagrin, M. Mazzoni, B. Bertini, K. Klobas, L. Piroli, *Entanglement dynamics and
+Page curves in random permutation circuits*,
+[Phys. Rev. Res. **8**, L012061](https://doi.org/10.1103/d8tm-1586) (2026),
+[arXiv:2505.06158](https://arxiv.org/abs/2505.06158).
+
+* B. Bertini, K. Klobas, P. Kos, D. Malz, *Random permutation circuits beyond qubits are quantum chaotic*,
+[Phys. Rev. B **113**, L100302](https://doi.org/10.1103/ql9x-6kzj) (2026),
+[arXiv:2508.10890](https://arxiv.org/abs/2508.10890).
+
+* Ž. Krajnik, K. Klobas, B. Bertini, T. Prosen, *Fluctuations of stochastic charged cellular automata*,
+[J. Stat. Mech. **2025**, 053209](https://doi.org/10.1088/1742-5468/add513) (2025),
+[arXiv:2502.02509](https://arxiv.org/abs/2502.02509).
+
+* K. Klobas, C. Rylands, B. Bertini, *Translation symmetry restoration
+under random unitary dynamics*,
+[Phys. Rev. B **111**, L140304](https://doi.org/10.1103/PhysRevB.111.L140304) (2025),
+[arXiv:2406.04296](https://arxiv.org/abs/2406.04296).
+
+* B. Bertini, K. Klobas, P. Kos, D. Malz, *Quantum and classical
+dynamics with random permutation circuits*,
+[Phys. Rev. X **15**, 011015] (https://doi.org/10.1103/PhysRevX.15.011015) (2025),
+[arXiv:2407.11960](https://arxiv.org/abs/2407.11960). 
+
+* C. De Fazio, J. P. Garrahan, K. Klobas, *Exact results on the
+dynamics of the stochastic Floquet-East model*,
+[J. Phys. A **57**, 505002](https://doi.org/10.1088/1751-8121/ad8e1c) (2024),
+[arXiv:2406.17464](https://arxiv.org/abs/2406.17464).
+
+* K. Klobas, *Non-equilibrium dynamics of symmetry-resolved
+entanglement and entanglement asymmetry: Exact asymptotics in Rule 54*,
+[J. Phys. A **57**, 505001](https://doi.org/10.1088/1751-8121/ad91fd) (2024),
+[arXiv:2407.21793](https://arxiv.org/abs/2407.21793).
+
 * K. Klobas, C. De Fazio, J. P. Garrahan, *Exact pretransition effects
 in kinetically constrained circuits: Dynamical fluctuations in the
 Floquet-East model*, [Phys. Rev. E **110**,

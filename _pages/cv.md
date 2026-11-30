@@ -24,7 +24,7 @@ Faculty of mathematics and physics, University of Ljubljana
 
 Employment History
 -----------------
-* Proleptic assistant professor (since April 2024)  
+* Assistant professor (since April 2024)  
 School of Physics and Astronomy, University of Birmingham
 
 * Postdoctoral research assistant (2022-2024)  
