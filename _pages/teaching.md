@@ -17,7 +17,7 @@ Short two-hour introduction to MPS and tensor networks
 
 4th year projects
 ---------
-Please contact me for potential topics.
+Please contact me for potential topics
 
 
 {% include base_path %}
