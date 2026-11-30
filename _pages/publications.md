@@ -33,7 +33,7 @@ Phys. Rev. B *in press* (2026),
 [arXiv:2603.23469](https://arxiv.org/abs/2603.23469).
 
 * R. Senese, B. Bertini, K. Klobas, P. Calabrese, *Athermality of generalized Gibbs ensembles*,
-[JQUANT **1**, 001006] (https://doi.org/10.22323/421920260816212446) (2026),
+[JQUANT **1**, 001006](https://doi.org/10.22323/421920260816212446) (2026),
 [arXiv:2606.30762](https://arxiv.org/abs/2606.30762).
 
 * J. Riddell, K. Klobas, B. Bertini, *Quantum state designs from minimally random quantum
@@ -61,7 +61,7 @@ under random unitary dynamics*,
 
 * B. Bertini, K. Klobas, P. Kos, D. Malz, *Quantum and classical
 dynamics with random permutation circuits*,
-[Phys. Rev. X **15**, 011015] (https://doi.org/10.1103/PhysRevX.15.011015) (2025),
+[Phys. Rev. X **15**, 011015](https://doi.org/10.1103/PhysRevX.15.011015) (2025),
 [arXiv:2407.11960](https://arxiv.org/abs/2407.11960). 
 
 * C. De Fazio, J. P. Garrahan, K. Klobas, *Exact results on the
